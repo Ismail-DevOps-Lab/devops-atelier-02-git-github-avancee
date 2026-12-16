@@ -20,3 +20,5 @@ champ.value = "";
 function supprimerapprenant(bouton) {
 bouton.parentElement.remove();
 }
+
+
