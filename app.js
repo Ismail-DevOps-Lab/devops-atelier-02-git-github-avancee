@@ -22,3 +22,4 @@ bouton.parentElement.remove();
 }
 
 
+// Recherche d'un apprenant par son nom
